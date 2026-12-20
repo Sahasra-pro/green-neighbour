@@ -14,8 +14,8 @@ class AppColors {
 }
 
 ThemeData buildTheme() => ThemeData(
-      useMaterial3: true,
-      colorScheme: ColorScheme.fromSeed(seedColor: AppColors.green),
-      scaffoldBackgroundColor: Colors.transparent,
-      fontFamily: 'Roboto',
-    );
+  useMaterial3: true,
+  colorScheme: ColorScheme.fromSeed(seedColor: AppColors.green),
+  scaffoldBackgroundColor: Colors.transparent,
+  fontFamily: 'Roboto',
+);
