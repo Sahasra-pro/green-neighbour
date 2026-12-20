@@ -1,0 +1,14 @@
+class: SustainabilityActivity
+table: sustainability_activity
+fields:
+  authUserId: UuidValue
+  title: String
+  category: String
+  description: String?
+  photoPath: String?
+  pointsAwarded: int
+  createdAt: DateTime, default=now
+
+indexes:
+  sustainability_activity_auth_user_created_idx:
+    fields: authUserId, createdAt

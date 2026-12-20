@@ -1,0 +1,4 @@
+class: ActivityPhotoUpload
+fields:
+  path: String
+  uploadDescription: String

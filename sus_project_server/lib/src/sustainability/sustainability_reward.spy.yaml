@@ -1,0 +1,14 @@
+class: SustainabilityReward
+table: sustainability_reward
+fields:
+  authUserId: UuidValue
+  code: String
+  title: String
+  description: String
+  pointsRequired: int
+  earnedAt: DateTime, default=now
+
+indexes:
+  sustainability_reward_user_code_unique_idx:
+    fields: authUserId, code
+    unique: true

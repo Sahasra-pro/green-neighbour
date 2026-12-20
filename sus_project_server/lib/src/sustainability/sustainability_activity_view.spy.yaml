@@ -1,0 +1,9 @@
+class: SustainabilityActivityView
+fields:
+  id: int
+  title: String
+  category: String
+  description: String?
+  photoUrl: Uri?
+  pointsAwarded: int
+  createdAt: DateTime

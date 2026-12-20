@@ -1,0 +1,7 @@
+class: SustainabilityRewardView
+fields:
+  code: String
+  title: String
+  description: String
+  pointsRequired: int
+  earnedAt: DateTime

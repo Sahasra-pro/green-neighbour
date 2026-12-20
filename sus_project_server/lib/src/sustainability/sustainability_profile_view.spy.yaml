@@ -1,0 +1,8 @@
+class: SustainabilityProfileView
+fields:
+  authUserId: UuidValue
+  fullName: String
+  email: String
+  phone: String?
+  points: int
+  activityCount: int

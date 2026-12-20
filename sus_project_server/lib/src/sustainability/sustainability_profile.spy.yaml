@@ -1,0 +1,16 @@
+class: SustainabilityProfile
+table: sustainability_profile
+fields:
+  authUserId: UuidValue
+  fullName: String
+  email: String
+  phone: String?
+  points: int, default=0
+  activityCount: int, default=0
+  createdAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+
+indexes:
+  sustainability_profile_auth_user_id_unique_idx:
+    fields: authUserId
+    unique: true

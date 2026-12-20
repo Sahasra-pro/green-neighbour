@@ -1,0 +1,5 @@
+class: SustainabilityDashboard
+fields:
+  profile: SustainabilityProfileView
+  activities: List<SustainabilityActivityView>
+  rewards: List<SustainabilityRewardView>
