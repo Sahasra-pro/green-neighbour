@@ -11,15 +11,14 @@ jobs:
     runs-on: ubuntu-latest
     env:
       VERSION: '4.2.0'
-      SERVERPOD_PASSWORD_database: 'O6FoCnv__S4S9Qb1t5r1VS-z-II9SW2S'
-      SERVERPOD_PASSWORD_redis: 'ay3oxevMXaXIeyPVN_6Ex_Cs1Pv6JFR1'
+      SERVERPOD_PASSWORD_database: "ci-${{ github.run_id }}-${{ github.run_attempt }}"
 
     steps:
       - uses: actions/checkout@v4
 
       - uses: subosito/flutter-action@v2
         with:
-          flutter-version: '3.44.4'
+          flutter-version: '3.50.3'
 
       # The test config sets `database.dataPath`, so the tests run against an
       # embedded PostgreSQL that Serverpod starts itself. No Docker needed.
